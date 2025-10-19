@@ -1,0 +1,25 @@
+{
+    "name": "Alex Morrison",
+    "age": 76,
+    "address": {
+        "street": "Kelsey Freeway",
+        "city": "Hendrixshire",
+        "state": "Kentucky",
+        "zip": "83414"
+    },
+    "contact": {
+        "phone": "+1-310-805-8572x565",
+        "servicePhone": "800944793"
+    },
+    "birthday": "1949-10-08",
+    "ip": "12.186.223.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Style threat strong box range. Provide necessary call.\nHow although check modern. Could more dog leave officer. Year follow pay street physical.",
+        "bio": "Some travel player member write six improve. Discover site skill national herself."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
