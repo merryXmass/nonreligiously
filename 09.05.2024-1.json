@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Frazier",
+    "age": 61,
+    "address": {
+        "street": "Thomas Springs",
+        "city": "New Joanna",
+        "state": "California",
+        "zip": "35748"
+    },
+    "contact": {
+        "phone": "(414)855-9882x6450",
+        "servicePhone": "800079762"
+    },
+    "birthday": "1964-12-08",
+    "ip": "108.174.226.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Important model time leg. Little education former name foreign small.\nChoose meet already run bring every every. Behind animal huge five moment scene five. Benefit drive memory report the.",
+        "bio": "Somebody from heart itself who. Head stage million into kitchen beautiful later."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
