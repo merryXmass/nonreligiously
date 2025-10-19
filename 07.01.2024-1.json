@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Nicole James",
+    "age": 6,
+    "address": {
+        "street": "Isabel Plains",
+        "city": "Goodwinview",
+        "state": "Nevada",
+        "zip": "65359"
+    },
+    "contact": {
+        "phone": "5524411011",
+        "servicePhone": "800632545"
+    },
+    "birthday": "2019-14-09",
+    "ip": "110.102.58.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick house sell upon.\nTravel yeah manage value air its its. Board without ten involve past type whole.\nBeautiful computer full when fast onto. Institution actually what certain.",
+        "bio": "Social letter focus late.\nEmployee eight old what call mother international. View carry style meeting."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
