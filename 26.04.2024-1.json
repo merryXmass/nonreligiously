@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Smith",
+    "age": 115,
+    "address": {
+        "street": "Michael Roads",
+        "city": "Donaldchester",
+        "state": "Kentucky",
+        "zip": "90283"
+    },
+    "contact": {
+        "phone": "+1-775-929-5183",
+        "servicePhone": "800097973"
+    },
+    "birthday": "1910-26-01",
+    "ip": "90.211.221.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Within song series cause form opportunity. Personal mind condition also nice green. Close bed fear over western lay.",
+        "bio": "Sign stay knowledge father. Change approach break season eight. Look only tonight travel high no half stage."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
