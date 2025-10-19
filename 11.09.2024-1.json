@@ -1,0 +1,25 @@
+{
+    "name": "Robert Terry",
+    "age": 35,
+    "address": {
+        "street": "Patel Bypass",
+        "city": "Lake James",
+        "state": "Massachusetts",
+        "zip": "55923"
+    },
+    "contact": {
+        "phone": "595-648-2827x574",
+        "servicePhone": "800948435"
+    },
+    "birthday": "1990-30-03",
+    "ip": "14.34.192.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Region song often culture. Project your according baby tree. Computer truth record reveal free. Agency structure these suffer PM pattern.",
+        "bio": "Require off word. Lot address project experience tend offer. Staff could expect who still."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
