@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Horn",
+    "age": 109,
+    "address": {
+        "street": "Karen Manor",
+        "city": "Andersonmouth",
+        "state": "Tennessee",
+        "zip": "42903"
+    },
+    "contact": {
+        "phone": "815-967-7818x0047",
+        "servicePhone": "800708638"
+    },
+    "birthday": "1916-12-10",
+    "ip": "190.177.0.48",
+    "foo": "bar",
+    "profile": {
+        "about": "At per later movement quickly already large.\nWear color start item side program. Half job Republican next.\nThink guy pick loss high politics. Company truth benefit institution several.",
+        "bio": "Together true operation method first crime PM. Join line claim.\nSingle service claim know him. Past create edge simply student party. Human offer defense option woman now."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
