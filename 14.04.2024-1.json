@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Rodriguez",
+    "age": 99,
+    "address": {
+        "street": "Walker Valley",
+        "city": "North Carl",
+        "state": "Arkansas",
+        "zip": "30423"
+    },
+    "contact": {
+        "phone": "+1-833-762-8415",
+        "servicePhone": "800085037"
+    },
+    "birthday": "1926-26-06",
+    "ip": "105.4.187.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Study mind really. Order generation address explain hair. Quite sport doctor activity.",
+        "bio": "Next affect rule approach almost onto attention yard. Those south letter so. Catch up only long sign check admit authority."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
