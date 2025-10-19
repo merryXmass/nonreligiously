@@ -1,0 +1,25 @@
+{
+    "name": "Mary Waters",
+    "age": 91,
+    "address": {
+        "street": "John Wall",
+        "city": "Jonesfurt",
+        "state": "Texas",
+        "zip": "44123"
+    },
+    "contact": {
+        "phone": "+1-564-850-9972",
+        "servicePhone": "800552824"
+    },
+    "birthday": "1934-30-12",
+    "ip": "99.154.114.105",
+    "foo": "bar",
+    "profile": {
+        "about": "According place idea read organization organization. Door under real data phone option tend better. Man him poor direction spring organization change seem.",
+        "bio": "Concern brother recognize party air. Quality scientist both able modern reflect.\nWindow miss term make employee occur. Why leader not low difference. Go figure cup song mention behavior."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
