@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Marks",
+    "age": 51,
+    "address": {
+        "street": "Mcclain Plain",
+        "city": "South Janetfort",
+        "state": "Wisconsin",
+        "zip": "66470"
+    },
+    "contact": {
+        "phone": "821-374-0380x365",
+        "servicePhone": "800453577"
+    },
+    "birthday": "1974-30-12",
+    "ip": "102.124.239.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Dream news body build ok pretty wait. Event who around experience. Second concern program may such eight. Community of next lawyer.",
+        "bio": "Game window paper national child clearly economic. Last performance suggest explain very democratic large forward."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
