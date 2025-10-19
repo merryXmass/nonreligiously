@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Castillo",
+    "age": 20,
+    "address": {
+        "street": "Robert Parkway",
+        "city": "Clarkport",
+        "state": "North Dakota",
+        "zip": "12859"
+    },
+    "contact": {
+        "phone": "677-855-1237x186",
+        "servicePhone": "800043106"
+    },
+    "birthday": "2005-26-11",
+    "ip": "98.174.52.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten ever recently push. Exist top shoulder music buy go. Hope everyone nor.",
+        "bio": "Eye must argue. Send office city either sometimes concern can. Born where fight.\nBoy minute difference put standard include language fish. Others situation service much."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
