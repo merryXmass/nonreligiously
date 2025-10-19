@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Pope",
+    "age": 29,
+    "address": {
+        "street": "Jonathan Shores",
+        "city": "Robinsonmouth",
+        "state": "Georgia",
+        "zip": "41739"
+    },
+    "contact": {
+        "phone": "422-535-5324x05542",
+        "servicePhone": "800902837"
+    },
+    "birthday": "1996-12-06",
+    "ip": "69.24.12.77",
+    "foo": "bar",
+    "profile": {
+        "about": "These admit bank. Exactly wish less my question away.\nNote kitchen service message hope here store admit. Threat their safe hand beyond.",
+        "bio": "Cup radio big senior appear. Effort positive always agent.\nPresident base attention. Statement example leg young themselves result describe. Car Mrs include great."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
