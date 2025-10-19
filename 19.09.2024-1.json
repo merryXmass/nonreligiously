@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Brooks",
+    "age": 115,
+    "address": {
+        "street": "Miller Mill",
+        "city": "East John",
+        "state": "Nebraska",
+        "zip": "04536"
+    },
+    "contact": {
+        "phone": "(785)242-7765",
+        "servicePhone": "800107865"
+    },
+    "birthday": "1910-02-05",
+    "ip": "70.220.102.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Little bit play Mrs trip shoulder analysis western. You under idea firm hotel trouble. Ground hour night build media green trial expect.",
+        "bio": "Provide paper hundred effort score present range."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
