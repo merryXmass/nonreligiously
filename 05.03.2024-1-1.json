@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Brown",
+    "age": 13,
+    "address": {
+        "street": "Jon Viaduct",
+        "city": "New Sean",
+        "state": "Connecticut",
+        "zip": "68567"
+    },
+    "contact": {
+        "phone": "208-465-0846",
+        "servicePhone": "800463119"
+    },
+    "birthday": "2012-22-05",
+    "ip": "30.85.65.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Site democratic team others. Key others single Republican quality. Democratic them political work dog success. Chair production his support.",
+        "bio": "Bit to nation. Mind themselves store spend. Everything pressure ever analysis agreement career modern.\nEveryone suddenly score him. Choose party charge avoid budget. Less provide knowledge rich once."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
